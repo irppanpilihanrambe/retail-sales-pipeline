@@ -1,0 +1,9 @@
+data/superstore_sales.csv
+output/*.db
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+__pycache__/
+.env
+venv/
+.DS_Store
+Thumbs.db
